@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title>카페 풀스택 데모</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>① 화면 (프론트엔드 · localhost:5500)</h1>
+  <p class="hint">버튼을 누르면 → 서버(127.0.0.1:8000)로 요청 → Router → Service → Repository → DB → 다시 화면</p>
+
+  <section>
+    <h2>메뉴 보기 <small>GET /menus · 로그인 필요 없음</small></h2>
+    <button id="load-menus">메뉴 불러오기</button>
+    <ul id="menus"></ul>
+  </section>
+
+  <section>
+    <h2>로그인 <small>POST /auth/login → 토큰</small></h2>
+    <input id="username" value="demo"> <input id="password" type="password" value="demo1234">
+    <button id="login">로그인</button> <span id="who">로그인 안 됨</span>
+  </section>
+
+  <section>
+    <h2>주문 <small>POST /orders · Authorization: Bearer 토큰</small></h2>
+    <select id="menu-select"></select> <input id="qty" type="number" value="1" min="1" max="20">
+    <button id="order">주문하기</button> <button id="my-orders">내 주문</button>
+    <ul id="orders"></ul>
+  </section>
+
+  <section>
+    <h2>AI 추천 <small>POST /ai/recommend · 서버가 DB 메뉴를 근거로 Claude 호출</small></h2>
+    <input id="mood" value="피곤하고 달달한 게 당겨요" size="30"> <button id="recommend">추천받기</button>
+    <p id="ai"></p>
+  </section>
+
+  <section class="log">
+    <h2>요청 기록 <small>화면이 보낸 요청과 받은 상태 코드</small></h2>
+    <ol id="log"></ol>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

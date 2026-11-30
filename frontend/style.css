@@ -1,0 +1,5 @@
+body { font-family: -apple-system, "Apple SD Gothic Neo", sans-serif; max-width: 760px; margin: 24px auto; padding: 0 16px; color: #222; }
+section { border: 1px solid #ddd; border-radius: 8px; padding: 12px 16px; margin: 12px 0; }
+h2 { font-size: 16px; margin: 0 0 8px; } h2 small { color: #888; font-weight: normal; margin-left: 6px; }
+.hint { color: #666; font-size: 14px; } .log { background: #f7f7f7; font-family: monospace; font-size: 13px; }
+.ok { color: #0a7d32; } .fail { color: #c62828; } button { cursor: pointer; }
